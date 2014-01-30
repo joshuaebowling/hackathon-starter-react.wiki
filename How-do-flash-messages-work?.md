@@ -59,3 +59,7 @@ body
       block content
   include partials/footer
 ```
+
+If you have any further questions about flash messages,
+please feel free to open an issue and I will update this wiki accordingly,
+or feel free to update it yourself if you  would like to include something that I missed.
