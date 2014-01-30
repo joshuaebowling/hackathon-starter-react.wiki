@@ -1,4 +1,3 @@
-###:bulb: How do flash messages work in this project?
 This project uses *express-flash* module for flash messages. And that
 module is built on top of *connect-flash*, which is what I used in
 this project initially. With *express-flash* you don't have to
