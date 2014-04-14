@@ -2,4 +2,6 @@
 
 ## Sites built with Hackathon Starter
 
-- [example site](https://github.com/sahat/hackathon-starter)
+- [add your site here](https://github.com/sahat/hackathon-starter)
+- [and here](https://github.com/sahat/hackathon-starter)
+- [or here](https://github.com/sahat/hackathon-starter)
